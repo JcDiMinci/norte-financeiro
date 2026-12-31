@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="quick_launch_entry"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_add"
+        android:shortcutShortLabel="@string/shortcut_quick_launch_short"
+        android:shortcutLongLabel="@string/shortcut_quick_launch_long">
+        <intent
+            android:action="com.financasquinzenal.app.ACTION_QUICK_LAUNCH"
+            android:targetPackage="com.financasquinzenal.app"
+            android:targetClass="com.financasquinzenal.app.MainActivity" />
+    </shortcut>
+</shortcuts>

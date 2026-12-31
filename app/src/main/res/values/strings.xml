@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Norte Financeiro</string>
+
+    <!-- Navegação principal -->
+    <string name="nav_home">Início</string>
+    <string name="nav_entries">Lançamentos</string>
+    <string name="nav_goals">Metas</string>
+    <string name="nav_reports">Relatórios</string>
+
+    <!-- Ações comuns -->
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_save">Salvar</string>
+    <string name="action_delete">Excluir</string>
+    <string name="action_undo">Desfazer</string>
+    <string name="action_close">Fechar</string>
+    <string name="action_back">Voltar</string>
+    <string name="action_continue">Continuar</string>
+    <string name="action_settings">Ajustes</string>
+
+    <!-- Bloqueio biométrico -->
+    <string name="lock_title">App bloqueado</string>
+    <string name="lock_subtitle">Confirme sua biometria, PIN ou senha do aparelho para visualizar seus dados financeiros.</string>
+    <string name="lock_unlock_button">Desbloquear</string>
+
+    <!-- Widget -->
+    <string name="widget_quick_launch">+ Lançar</string>
+    <string name="widget_projected_balance">Saldo previsto</string>
+    <string name="widget_daily_free">Livre p/ diárias</string>
+
+    <!-- App Shortcuts -->
+    <string name="shortcut_quick_launch_short">Lançar</string>
+    <string name="shortcut_quick_launch_long">Novo lançamento</string>
+</resources>

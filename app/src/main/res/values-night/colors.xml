@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Widget (Escuro - Editorial v2 Glacier Sky & Deep Navy) -->
+    <color name="widget_bg">#FF101824</color>
+    <color name="widget_border">#FF223247</color>
+    <color name="widget_label">#FF9BB0C9</color>
+    <color name="widget_value">#FFECF3FC</color>
+    <color name="widget_deficit">#FFFF8AA0</color>
+    <color name="widget_daily_ok">#FF6EE7B7</color>
+    <color name="widget_daily_warn">#FFF6C75A</color>
+    <color name="widget_btn_bg">#FF7BC4F8</color>
+    <color name="widget_btn_text">#FF062946</color>
+</resources>

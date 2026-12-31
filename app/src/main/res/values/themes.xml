@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="norte_dark_window_bg">#FF080D14</color>
+
+    <style name="Theme.FinancasQuinzenalApp" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>

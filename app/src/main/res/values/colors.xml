@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Widget (Claro - Editorial v2) -->
+    <color name="widget_bg">#FFFFFFFF</color>
+    <color name="widget_border">#FFDCE4DF</color>
+    <color name="widget_label">#FF52635A</color>
+    <color name="widget_value">#FF0F1A14</color>
+    <color name="widget_deficit">#FFC0262D</color>
+    <color name="widget_daily_ok">#FF0E7A45</color>
+    <color name="widget_daily_warn">#FFA94E00</color>
+    <color name="widget_btn_bg">#FF0A5C36</color>
+    <color name="widget_btn_text">#FFFFFFFF</color>
+</resources>
