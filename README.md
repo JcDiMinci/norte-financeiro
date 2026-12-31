@@ -59,9 +59,26 @@ O **Norte Financeiro** é um aplicativo Android gratuito e **100% offline**, fei
 
 ## Como instalar
 
+### Android (`.apk`)
 1. Acesse a aba **[Releases](../../releases)** deste repositório.
 2. Baixe o arquivo `.apk` da versão mais recente.
 3. Abra o arquivo no Android (API 26 / Android 8.0 ou superior) e permita a instalação a partir da origem, se solicitado.
+
+### iPhone (iOS) e PC — Versão Web / PWA Gratuita
+Sem precisar pagar a taxa da App Store nem ter Mac, o **Norte Financeiro** também funciona no iPhone, iPad e computador via **PWA 100% offline** (hospedada gratuitamente no GitHub Pages):
+
+1. Acesse **[https://jcdiminci.github.io/norte-financeiro/](https://jcdiminci.github.io/norte-financeiro/)** pelo **Safari** no iPhone.
+2. Toque em **Compartilhar** → **"Adicionar à Tela de Início"**.
+3. O app ganha ícone próprio, abre em tela cheia e salva todos os dados apenas no aparelho (`IndexedDB`).
+
+- **Compatível com o backup Android:** o arquivo `.json` (versão 8) exportado no Android pode ser restaurado diretamente na versão Web/iPhone (e vice-versa).
+- **Para rodar localmente:**
+  ```bash
+  cd web
+  npm install
+  npm test
+  npm run dev
+  ```
 
 ---
 

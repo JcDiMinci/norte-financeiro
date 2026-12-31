@@ -1,0 +1,281 @@
+@font-face {
+  font-family: 'Inter';
+  src: url('../fonts/inter_regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Inter';
+  src: url('../fonts/inter_medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Inter';
+  src: url('../fonts/inter_semibold.ttf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Inter';
+  src: url('../fonts/inter_bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: light dark;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, sans-serif;
+
+  /* Default (Claro — Alabaster & Deep Pine) */
+  --bg: #F6F7F5;
+  --card: #FFFFFF;
+  --card2: #F0F3F1;
+  --line: #E3E8E5;
+  --ctl: #7B8781;
+  --tx: #0E1512;
+  --tx2: #56645E;
+  --primary: #0A5C36;
+  --on-primary: #FFFFFF;
+  --primary-container: #E0F4EA;
+  --on-primary-container: #063B22;
+  --hero: #0C2A21;
+  --hero-start: #0B221B;
+  --hero-end: #105239;
+  --hero-glow: rgba(52, 211, 153, 0.22);
+  --on-hero: #F7FBF9;
+  --on-hero2: #BBDCD0;
+  --hero-track: rgba(255, 255, 255, 0.22);
+  --hero-cell-bg: rgba(255, 255, 255, 0.10);
+  --receita: #0A6E3F;
+  --receita-tint: rgba(10, 110, 63, 0.14);
+  --despesa: #C42836;
+  --on-despesa: #FFFFFF;
+  --alerta: #A64B00;
+  --alerta-bg: #FFF4DE;
+  --info: #1B57B8;
+  --c1-alimentacao: #D9480F;
+  --c2-moradia: #2563EB;
+  --c3-educacao: #7C3AED;
+  --cat-transporte: #007EB2;
+  --cat-saude: #008673;
+  --cat-lazer: #967100;
+  --cat-compras: #B6567F;
+  --c6-outros: #64748B;
+  --shadow-card: 0 2px 10px rgba(11, 31, 23, 0.05);
+  --shadow-hero: 0 12px 30px rgba(11, 31, 23, 0.18);
+  --target-size: 36px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) {
+    --bg: #080D14;
+    --card: #101824;
+    --card2: #172233;
+    --line: #223247;
+    --ctl: #637B96;
+    --tx: #F0F5FA;
+    --tx2: #93AAC4;
+    --primary: #7BC4F8;
+    --on-primary: #071D33;
+    --primary-container: #163454;
+    --on-primary-container: #D8EEFF;
+    --hero: #122740;
+    --hero-start: #153254;
+    --hero-end: #0C1A2D;
+    --hero-glow: rgba(123, 196, 248, 0.22);
+    --on-hero: #F0F5FA;
+    --on-hero2: #BAD5F0;
+    --receita: #5EE0A3;
+    --receita-tint: rgba(94, 224, 163, 0.14);
+    --despesa: #FF7D95;
+    --on-despesa: #3B0712;
+    --alerta: #F7C95C;
+    --alerta-bg: #282110;
+    --info: #A6A8FF;
+    --c1-alimentacao: #FF8A5B;
+    --c2-moradia: #7AA2FF;
+    --c3-educacao: #B79BFF;
+    --cat-transporte: #5BC0F8;
+    --cat-saude: #3FD0B5;
+    --cat-lazer: #FFD166;
+    --cat-compras: #F58FB8;
+    --c6-outros: #9AA8B8;
+    --shadow-card: 0 2px 12px rgba(0, 0, 0, 0.28);
+    --shadow-hero: 0 12px 32px rgba(0, 0, 0, 0.42);
+  }
+}
+
+:root[data-theme='CLARO'] {
+  color-scheme: light;
+}
+
+:root[data-theme='ESCURO'] {
+  color-scheme: dark;
+  --bg: #080D14;
+  --card: #101824;
+  --card2: #172233;
+  --line: #223247;
+  --ctl: #637B96;
+  --tx: #F0F5FA;
+  --tx2: #93AAC4;
+  --primary: #7BC4F8;
+  --on-primary: #071D33;
+  --primary-container: #163454;
+  --on-primary-container: #D8EEFF;
+  --hero: #122740;
+  --hero-start: #153254;
+  --hero-end: #0C1A2D;
+  --hero-glow: rgba(123, 196, 248, 0.22);
+  --on-hero: #F0F5FA;
+  --on-hero2: #BAD5F0;
+  --hero-track: rgba(255, 255, 255, 0.22);
+  --hero-cell-bg: rgba(255, 255, 255, 0.10);
+  --receita: #5EE0A3;
+  --receita-tint: rgba(94, 224, 163, 0.14);
+  --despesa: #FF7D95;
+  --on-despesa: #3B0712;
+  --alerta: #F7C95C;
+  --alerta-bg: #282110;
+  --info: #A6A8FF;
+  --c1-alimentacao: #FF8A5B;
+  --c2-moradia: #7AA2FF;
+  --c3-educacao: #B79BFF;
+  --cat-transporte: #5BC0F8;
+  --cat-saude: #3FD0B5;
+  --cat-lazer: #FFD166;
+  --cat-compras: #F58FB8;
+  --c6-outros: #9AA8B8;
+  --shadow-card: 0 2px 12px rgba(0, 0, 0, 0.28);
+  --shadow-hero: 0 12px 32px rgba(0, 0, 0, 0.42);
+}
+
+:root[data-theme='FISHMANS'] {
+  color-scheme: light;
+  --bg: #F2F8FD;
+  --card: #FFFFFF;
+  --card2: #E7F1FB;
+  --line: #C8E0F4;
+  --ctl: #6B8CAE;
+  --tx: #14283D;
+  --tx2: #4D6B88;
+  --primary: #216DB3;
+  --on-primary: #FFFFFF;
+  --primary-container: #D6ECFF;
+  --on-primary-container: #0E3559;
+  --hero: #A9D6F5;
+  --hero-start: #BFE2FB;
+  --hero-end: #8CC4EE;
+  --hero-glow: rgba(255, 255, 255, 0.55);
+  --on-hero: #14283D;
+  --on-hero2: #294A6B;
+  --hero-track: rgba(20, 40, 61, 0.16);
+  --hero-cell-bg: rgba(255, 255, 255, 0.42);
+  --receita: #0B7450;
+  --receita-tint: rgba(11, 116, 80, 0.14);
+  --despesa: #C23A4B;
+  --on-despesa: #FFFFFF;
+  --alerta: #A85A00;
+  --alerta-bg: #FFF3DC;
+  --info: #494DC2;
+  --c1-alimentacao: #C9410B;
+  --c2-moradia: #1D5FD4;
+  --c3-educacao: #6E35D8;
+  --cat-transporte: #0474A4;
+  --cat-saude: #057B69;
+  --cat-lazer: #8A6804;
+  --cat-compras: #AA4D75;
+  --c6-outros: #5B636E;
+  --shadow-card: 0 2px 10px rgba(20, 40, 61, 0.06);
+  --shadow-hero: 0 12px 28px rgba(33, 109, 179, 0.18);
+}
+
+:root[data-theme='LARKS_TONGUES'] {
+  color-scheme: light;
+  --bg: #FBF7EC;
+  --card: #FFFDF7;
+  --card2: #F3EAD6;
+  --line: #E2D6C1;
+  --ctl: #7D6B5D;
+  --tx: #241614;
+  --tx2: #63463E;
+  --primary: #9E1F33;
+  --on-primary: #FFFDF7;
+  --primary-container: #F9DCE1;
+  --on-primary-container: #4D0C17;
+  --hero: #8C1B2D;
+  --hero-start: #9F1D32;
+  --hero-end: #6B1020;
+  --hero-glow: rgba(244, 197, 83, 0.24);
+  --on-hero: #FFFDF7;
+  --on-hero2: #F5D6DB;
+  --hero-track: rgba(255, 253, 247, 0.20);
+  --hero-cell-bg: rgba(255, 253, 247, 0.14);
+  --receita: #1E7350;
+  --receita-tint: rgba(30, 115, 80, 0.14);
+  --despesa: #B3261E;
+  --on-despesa: #FFFFFF;
+  --alerta: #A85C00;
+  --alerta-bg: #FFF2D6;
+  --info: #1D6F9E;
+  --c1-alimentacao: #C4420B;
+  --c2-moradia: #9E1F33;
+  --c3-educacao: #6935D0;
+  --cat-transporte: #0371A0;
+  --cat-saude: #077867;
+  --cat-lazer: #866502;
+  --cat-compras: #A74B73;
+  --c6-outros: #6B5850;
+  --shadow-card: 0 2px 10px rgba(58, 18, 25, 0.06);
+  --shadow-hero: 0 12px 28px rgba(107, 16, 32, 0.24);
+}
+
+:root[data-theme='BEATRICE'] {
+  color-scheme: light;
+  --bg: #FDF8EA;
+  --card: #FFFDF6;
+  --card2: #F6ECCE;
+  --line: #DDBB68;
+  --ctl: #9A772A;
+  --tx: #2B1E08;
+  --tx2: #6D5527;
+  --primary: #8A5E00;
+  --on-primary: #FFFFFF;
+  --primary-container: #FCE9B2;
+  --on-primary-container: #3E2900;
+  --hero: #F1CA63;
+  --hero-start: #F6D472;
+  --hero-end: #DDA833;
+  --hero-glow: rgba(255, 248, 220, 0.50);
+  --on-hero: #241804;
+  --on-hero2: #4F380B;
+  --hero-track: rgba(36, 24, 4, 0.16);
+  --hero-cell-bg: rgba(255, 255, 255, 0.48);
+  --receita: #1D754F;
+  --receita-tint: rgba(29, 117, 79, 0.14);
+  --despesa: #A62639;
+  --on-despesa: #FFFFFF;
+  --alerta: #964E00;
+  --alerta-bg: #FFF1D0;
+  --info: #5943A6;
+  --c1-alimentacao: #C6420A;
+  --c2-moradia: #A62639;
+  --c3-educacao: #654BB0;
+  --cat-transporte: #0572A0;
+  --cat-saude: #097968;
+  --cat-lazer: #876605;
+  --cat-compras: #A84B74;
+  --c6-outros: #5B6572;
+  --shadow-card: 0 2px 10px rgba(74, 52, 8, 0.08);
+  --shadow-hero: 0 12px 28px rgba(138, 94, 0, 0.22);
+}
+
+@media (pointer: coarse) {
+  :root {
+    --target-size: 44px;
+  }
+}

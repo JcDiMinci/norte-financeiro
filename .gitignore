@@ -40,6 +40,8 @@ passwords.txt
 *.apk
 *.aab
 *.idsig
+web/node_modules/
+web/dist/
 
 # Arquivos temporários e documentos internos locais
 ~$*
